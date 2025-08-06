@@ -1,0 +1,331 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web page</title>
+    <style>
+        h1{
+            padding: 15px;
+        }
+        header,footer{
+            text-align: center;
+            padding: 20px;
+            background-color: rgb(242, 243, 244);
+        }
+        button{
+            padding:8px;
+            background-color: bisque;
+            border-radius: 8px;
+        }
+        .container{
+            display: flex;
+           
+            height: 100vh auto;
+            align-items: center;
+            justify-content:space-around;
+            gap: 20px;
+        }
+        .content{
+            width: 100px auto ;
+            padding: 20px;
+            background-color: wheat;
+            
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(red, green, blue, alpha);
+            text-align: center;
+        }
+        .content img{
+            width: 250px;
+            border-radius: 8px;
+            height: 150px;
+        }
+        .content p{
+            color: rgb(190, 7, 89);
+            line-height: 10px;
+        } 
+        main{
+max-width: 800px auto;
+margin: 20px auto;
+padding: 20px;
+background-color: rgb(232, 135, 9);
+}
+button{
+    color: azure;
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(9,4fr);
+    gap: 20px; 
+}
+.grid-container1{
+    display: grid;
+    grid-template-columns: repeat(2,3fr);
+    gap: 20px;
+}
+.product{
+    padding: 15px;
+    background-color:rgb(18, 15, 15) ;
+    border-radius: 8px;
+    box-shadow: rgba(red, green, blue, alpha);
+    text-align: center;
+}
+.product img{
+    width: 100% ;
+    border-radius: 8px;
+    border: solid gray;
+}
+.product h2 {
+    color: white;
+     margin: 10px 0; 
+     font-size: 18px;
+} 
+.product p{
+    color: bisque;
+}
+.featured{
+    grid-column: span 2;
+    padding: 15px;
+    background-color:bisque;
+    border-radius: 8px;
+    box-shadow: rgba(red, green, blue, alpha);
+    text-align: center;
+    width: 210px;
+    gap: 10px;
+}
+table button{
+    width: 100%;
+    height: 50%;
+    background-color:rgb(173, 8, 8);
+} 
+table h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card{
+    width: 300px;
+    margin: 30px;
+    padding: 20px;
+    background-color: bisque;
+    border: 2px solid black;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow:0 4px 8px rgba(red, green, blue, alpha) ;
+    align-items: center;
+}
+.card img{
+    width: 100%;
+    border-radius: 8px;
+}
+.card h2{
+    text-align: center;
+    color: black;
+}
+.card p{
+    color: darkslategray;
+    text-align: center;
+}
+    </style>
+</head>
+ <main>
+<body>
+    <header><h2>RIO'S RESTAURANT</h2>
+    <nav>
+       <button> <a href="#fastfood">FAST FOOD</a></button>
+        <button> <a href="#cakes">CAKES</a></button>
+         <button> <a href="#softdrinks">SOFT DRINKS</a></button>
+    </nav>
+    </header>
+    <main>
+        <section id="fastfood">
+       <center> <table border="5">
+         <thead>
+        <th>
+      <center> <button><h1>FAST FOODS</h1> </button></center>
+        </th>
+        </thead>
+        <tbody>
+            <td>
+                <br>
+            <div class="container">
+                <div class="content">
+                    <img src="c:\Users\riore\Downloads\Free-Food-Images-Download.jpg" alt="content image">
+                    <h2>Pizza-large</h2>
+                    <p>₹499 - Simple and reliable</p>
+                  <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\045d82a86281fe45831a02aaa0b0f0ab.jpg" alt="content image">
+                    <h2>Chicken-grill</h2>
+                    <p>₹599 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\Desktop-Food-Images-Download.jpg" alt="content image">
+                    <h2>Grilled-meat</h2>
+                    <p>₹399 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                </div>
+                <br>
+                <br>
+                <div class="container">
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\pexels-chan-walrus-958545.jpg" alt="content image">
+                    <h2>Butter-naan</h2>
+                    <p>₹399 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\MDzowJ.jpg" alt="content image">
+                    <h2>Burger-veg</h2>
+                    <p>₹99 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\l-intro-1682446897.jpg" alt="content image">
+                    <h2>Sandwich-non</h2>
+                    <p>₹199 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+                    <div class="content">
+                    <img src="c:\Users\riore\Downloads\pexels-ella-olsson-572949-1640772.jpg" alt="content image">
+                    <h2>chopped-meat</h2>
+                    <p>₹599 - Simple and reliable</p>
+                      <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center> 
+                </div>
+            </div>
+        </section>
+        </td>
+        </tbody>
+        </table>
+         </center> 
+  <section id="cakes">
+     <center> <table border="4">
+         <thead>
+        <th>
+      <center> <button style="background-color:rgb(14, 18, 149);"><h2 style="color: black;">CAKES-DESSERTS</h2> </button></center>
+        </th>
+        </thead>
+        <tbody>
+            <td>
+                <br>
+<div class="grid-container">
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\396866-free-download-cake-wallpaper-hd-background-image-pics-photo.jpg" alt="product image">
+        <h2>chocolate-raspberry</h2>
+        <p>₹499 - Simple and reliable</p>
+        <br>
+        <br>
+        <br>
+    </div>
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\thumb-1920-953997.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\915726.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+    <div class=" featured product">
+        <img src="c:\Users\riore\Downloads\chocolate-raspberry-cake-uhd-4k-wallpaper.jpg" alt="product featured">
+        <h2 style="color: brown;">chocolate-raspberry-cake</h2>
+        <p style="color: black;">₹499 - Simple and reliable</p>
+    </div>
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\thumb-1920-865203.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+     <div class="product">
+        <img src="c:\Users\riore\Downloads\thumb-1920-878130.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+     <div class="product">
+        <img src="c:\Users\riore\Downloads\856099.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+     <div class="product">
+        <img src="c:\Users\riore\Downloads\983077.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+</div>
+<br>
+<div class="grid-container1">
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\983077.jpg" alt="product image">
+        <h2>chocolate-cake-dessert</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+    <div class="grid-container1">
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\wp7367672.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+        <img src="c:\Users\riore\Downloads\Piece-of-chocolate-cake-dessert_3840x2160.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+    <div class="grid-container1">
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\chocolate-raspberry-cake-uhd-4k-wallpaper.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+    <div class=" featured product">
+        <img src="c:\Users\riore\Downloads\1080456.jpg" alt="product featured">
+        <h2 style="color: brown;">chocolate-raspberry-cake</h2>
+        <p style="color: black;">₹499 - Simple and reliable</p>
+    </div>
+    <div class="product">
+        <img src="c:\Users\riore\Downloads\560347-cake-4k-wallpaper.jpg" alt="product image">
+        <h2>cake-wallpaper</h2>
+        <p>₹499 - Simple and reliable</p>
+    </div>
+</div>
+  </section>
+      </td>
+        </tbody>
+        </table>
+         </center> 
+         <br>
+         <br>
+         <section id="softdrinks">
+            <center> <button style="background-color:rgb(210, 6, 74); width: 100%;" ><h2 style="color: black;">SOFT-DRINKS</h2> </button></center>
+         <div class="card">
+            <img src="c:\Users\riore\Downloads\d0ad10161958059.63ced2daac5f1.jpg" alt="card image">
+            <h2>Red-bull</h2>
+            <p>₹120 - Simple and reliable</p>
+            <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center>
+         </div>
+          <div class="card">
+            <img src="c:\Users\riore\Downloads\1195449.jpg" alt="card image">
+            <h2>Monster-energy</h2>
+            <p>₹110 - Simple and reliable</p>
+            <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center>
+         </div>
+           <div class="card">
+            <img src="c:\Users\riore\Downloads\PredatorLayout.webp" alt="card image">
+            <h2>Predator-drink</h2>
+            <p>₹50 - Simple and reliable</p>
+            <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center>
+         </div>
+           <div class="card">
+            <img src="c:\Users\riore\Downloads\Coca-Cola-Business-History-950x650.png" alt="card image">
+            <h2>coca-cola</h2>
+            <p>₹60 - Simple and reliable</p>
+            <center> <button style="background-color: rgb(173, 8, 8);"> BUY</button></center>
+         </div>
+</section>
+</body>
+<footer>
+     <footer>
+    <p>&copy; 2025 Revanth. All rights reserved.</p>
+  </footer>
+</footer>
+
+ </main>
+</html>
